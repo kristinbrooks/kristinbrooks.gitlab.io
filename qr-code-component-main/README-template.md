@@ -32,12 +32,9 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### What I learned
 
-I learned a bit of HTML and CSS a couple of years ago while doing some tutorials. But I don't think I've done any since then so this was my first project towards remembering what I learned but wihtout following along with a tutorial. Learning by doing for the win!
+I learned a bit of HTML and CSS a couple of years ago while doing some tutorials. But I don't think I've done any since then so this was my first project towards remembering what I learned but without following along with a tutorial. Learning by doing for the win!
 
 ## Author
 
-- GitLab - [@kristinbrooks](https://gitlab.com/kristinbrooks)
-- GitHub - [kristinbrroks](https://github.com/kristinbrooks)
-- Frontend Mentor - [@kristinbrooks](https://www.frontendmentor.io/profile/kristinbrooks)
+c
 
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
