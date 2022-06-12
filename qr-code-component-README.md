@@ -16,11 +16,11 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Screenshot
 
-![](./images/qr-code-screenshot.png)
+![](images/qr-code-screenshot.png)
 
 ### Links
 
-- Solution URL: [Gitlab](https://gitlab.com/kristinbrooks/frontend-mentor-challenges/-/tree/main/qr-code-component-main)
+- Solution URL: [Gitlab](https://gitlab.com/kristinbrooks/kristinbrooks.gitlab.io/-/tree/main/public)
 - Live Site URL: [QR code component](https://kristinbrooks.gitlab.io/qr-code-component.html)
 
 ## My process
