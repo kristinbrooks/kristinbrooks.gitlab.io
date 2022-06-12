@@ -35,6 +35,10 @@ main {
     width: 920px;
     text-align: left;
     display: flex;
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
 }
 
 p {
@@ -60,19 +64,17 @@ svg {
 }
 
 .box {
-    width: 327px;
+    width: 307px;
     height: 500px;
 }
 
 .content-area {
     margin: 48px;
-    width: 212px;
 }
 
 .luxury {
     background-color: hsl(179, 100%, 13%);
     width: 307px;
-    margin-left: -20px;
     border-top-right-radius: 8px;
     border-bottom-right-radius: 8px;
 }
@@ -101,7 +103,6 @@ svg {
 
 .suvs {
     background-color: hsl(184, 100%, 22%);
-    margin-left: -20px;
 }
 
 .suvs button {
@@ -110,4 +111,40 @@ svg {
 
 .suvs button:hover {
     color: hsla(0, 0%, 100%, 1);
+}
+
+@media (max-width: 920px) {
+    main {
+        display: unset;
+        position: unset;
+        left: unset;
+    }
+
+    p {
+        margin-bottom: 25px;
+    }
+
+    .box {
+        width: 327px;
+        height: 442px;
+        margin: 0;
+        display: flex;
+    }
+
+    .luxury {
+        width: 327px;
+        margin-left: 0;
+        border-top-right-radius: 0;
+        border-bottom-right-radius: 8px;
+        border-bottom-left-radius: 8px;
+        padding-bottom: 10px;
+
+    }
+
+    .sedans {
+        background-color: hsl(31, 77%, 52%);
+        border-bottom-left-radius: 0;
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+    }
 }
