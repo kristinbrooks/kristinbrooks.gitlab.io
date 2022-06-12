@@ -35,6 +35,7 @@ h1 {
     font-size: 28px;
     font-weight: 900;
     margin-bottom: 17px;
+    color: 	hsl(223, 47%, 23%)
 }
 
 .attribution {
@@ -58,7 +59,7 @@ h1 {
 }
 
 .cancel:hover {
-    color: hsl(0, 100%, 0%);
+    color: 	hsl(223, 47%, 23%);
 }
 
 .change-plan {
@@ -77,6 +78,7 @@ h1 {
     font-weight: 900;
     margin-top: 24px;
     margin-bottom: auto;
+    color: 	hsl(223, 47%, 23%)
 }
 
 .description {
