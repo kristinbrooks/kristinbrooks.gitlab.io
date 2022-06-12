@@ -25,7 +25,9 @@ Users should be able to:
 
 ### Screenshot
 
-![](./screenshot.jpg)
+![Desktop Screenshot](./images/desktop-3-column-preview-card-component.png)
+![Button Hover Screenshot](./images/hover-3-column-preview-card-component.png)
+![Mobile Screenshot](./images/mobile-3-column-preview-card-component.png)
 
 ### Links
 
@@ -41,16 +43,14 @@ Users should be able to:
 
 ### What I learned
 
-- Making things next to each other rather than only on top of each other
-- Setting hover states
+I stared learning a tiny bit about how to make things responsive. 
 
 ### Continued development
 
-I still need to focus on pretty much everything. 😂
+I still need to focus on pretty much everything...especially the details of what the different `position` types do and making things responsive. I couldn't get the mobile version footer to do what I wanted and I couldn't get it to be centered on the narrower screen.
 
 ## Author
 
 - GitLab - [@kristinbrooks](https://gitlab.com/kristinbrooks)
 - GitHub - [kristinbrroks](https://github.com/kristinbrooks)
 - Frontend Mentor - [@kristinbrooks](https://www.frontendmentor.io/profile/kristinbrooks)
-- 
