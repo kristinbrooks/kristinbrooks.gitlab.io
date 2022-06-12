@@ -111,6 +111,10 @@ box-shadow(0 px 20 px 20 px rgba(13, 48, 189, 0.151826));
     align-items: center;
 }
 
+.plan-selection div {
+    text-align: center;
+}
+
 .price {
     font-weight: 500;
     color: hsl(224, 23%, 55%);
