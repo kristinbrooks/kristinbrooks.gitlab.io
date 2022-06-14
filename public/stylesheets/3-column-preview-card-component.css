@@ -37,13 +37,7 @@ h1 {
 }
 
 main {
-    /*width: 920px;*/
-    /*text-align: left;*/
     display: flex;
-    /*position: fixed;*/
-    /*left: 50%;*/
-    /*top: 50%;*/
-    /*transform: translate(-50%, -50%);*/
     max-width: 920px;
 }
 
@@ -60,10 +54,6 @@ svg {
 .attribution {
     font-size: 11px;
     margin-top: 50px;
-    /*position: fixed;*/
-    /*left: 50%;*/
-    /*transform: translate(-50%);*/
-    /*bottom: 10px;*/
 }
 
 .attribution a {

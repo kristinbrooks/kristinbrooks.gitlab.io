@@ -1,0 +1,127 @@
+:root {
+    font-size: 16px;
+}
+
+*, *:before, *:after {
+    box-sizing: border-box;
+}
+
+html body {
+    width: 100vw;
+}
+
+body {
+    background-color: hsl(0, 0%, 98%);
+    font-family: 'Red Hat Display', sans-serif;
+    font-weight: 400;
+    line-height: 26px;
+    color: hsl(240, 10%, 57%);
+    text-align: center;
+    margin: 0;
+}
+
+button {
+    color: hsl(0, 0%, 98%);
+    font-size: 1rem;
+    font-weight: 900;
+    border: none;
+    border-radius: 29px;
+}
+
+h1 {
+    color: hsl(240, 21%, 20%);
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 44px;
+    margin-top: 48px;
+}
+
+h2 {
+    color: hsl(192, 37%, 48%);
+    font-weight: 900;
+}
+
+h3 {
+    color: hsl(240, 21%, 20%);
+    font-size: 2.25rem;
+    font-weight: 900;
+    line-height: 36px;
+}
+
+h4 {
+    font-size: 2.25rem;
+    font-weight: 900;
+    line-height: 36px;
+}
+
+p {
+/*    margin-right: 24px;*/
+/*    margin-left: 24px;*/
+/*    width: 327px;*/
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+span {
+    color: hsl(191, 62%, 70%);
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.chat p {
+    margin-top: 24px;
+}
+
+.download {
+    background-color: hsl(192, 37%, 48%);
+    width: 193px;
+    height: 58px;
+}
+
+.footer {
+    background-image: url("../assets/mobile/image-footer.jpg");
+    background-repeat: no-repeat;
+    background-size: 100vw;
+    height: 428px;
+    color: hsl(0, 0%, 98%);
+}
+
+.footer .download {
+    margin-bottom: 72px;
+}
+
+.footer p {
+    margin-bottom: 32px;
+}
+
+.hero {
+    width: 110vw;
+    transform: translate(-5vw);
+}
+
+.info {
+    background-color: hsl(268, 34%, 53%);
+    width: 139px;
+    height: 58px;
+}
+
+.logo {
+    margin-top: 51px;
+    margin-bottom: 56px;
+}
+
+.meetings {
+
+}
+
+.meetings p {
+    margin-top: 32px;
+}
