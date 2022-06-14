@@ -91,10 +91,8 @@ Use this section to outline areas that you want to continue focusing on in futur
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
-
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
+- [css-tricks flexbox guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- [This](https://stackoverflow.com/questions/4861224/how-to-use-css-to-surround-a-number-with-a-circle#:~:text=To%20create%20a%20circle%2C%20make,and%20height%20at%20same%20time) stackoverflow question helped me make the circles around the numbers
 
 ## Author
 

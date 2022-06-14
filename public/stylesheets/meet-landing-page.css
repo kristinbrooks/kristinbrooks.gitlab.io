@@ -39,6 +39,7 @@ h1 {
 h2 {
     color: hsl(192, 37%, 48%);
     font-weight: 900;
+    margin-top: 64px;
 }
 
 h3 {
@@ -46,28 +47,26 @@ h3 {
     font-size: 2.25rem;
     font-weight: 900;
     line-height: 36px;
+    width: 327px;
+    margin-top: 24px;
 }
 
 h4 {
     font-size: 2.25rem;
     font-weight: 900;
     line-height: 36px;
+    margin-top: 64px;
 }
 
 p {
-/*    margin-right: 24px;*/
-/*    margin-left: 24px;*/
-/*    width: 327px;*/
+    width: 327px;
 }
 
 section {
     display: flex;
     flex-direction: column;
     align-items: center;
-}
-
-span {
-    color: hsl(191, 62%, 70%);
+    justify-content: center;
 }
 
 .buttons {
@@ -80,8 +79,34 @@ span {
     margin-top: 24px;
 }
 
-.download {
+.chat .download {
+    margin-top: 32px;
     background-color: hsl(192, 37%, 48%);
+}
+
+.chat span {
+    color: hsl(191, 62%, 70%);
+}
+
+.circle {
+    border: 1px solid hsl(240, 10%, 80%);
+    border-radius: 50%;
+    font-size: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 3.1rem;
+    height: 3.1rem;
+    background-color: hsl(0, 0%, 98%);
+}
+
+.color-layer {
+    background-color: hsla(192, 37%, 48%, 0.9);
+    width: 100vw;
+    height: 428px;
+}
+
+.download {
     width: 193px;
     height: 58px;
 }
@@ -95,11 +120,17 @@ span {
 }
 
 .footer .download {
-    margin-bottom: 72px;
+    margin-top: 32px;
+    background-color: hsl(268, 34%, 53%);
+}
+
+.footer span {
+    color: hsl(268, 78%, 80%);
 }
 
 .footer p {
-    margin-bottom: 32px;
+    margin-top: 24px;
+    font-size: 1.125rem;
 }
 
 .hero {
@@ -111,6 +142,15 @@ span {
     background-color: hsl(268, 34%, 53%);
     width: 139px;
     height: 58px;
+    margin-top: 16px;
+}
+
+.line {
+    width: 1rem;
+    height: 5rem;
+    border-right: 1px solid hsl(240, 10%, 80%);
+    margin: 0;
+    transform: translate(.6rem);
 }
 
 .logo {
@@ -118,10 +158,14 @@ span {
     margin-bottom: 56px;
 }
 
-.meetings {
-
-}
-
 .meetings p {
     margin-top: 32px;
+}
+
+.numbers {
+    margin-top: 64px;
+}
+
+.meetings .numbers {
+    margin-bottom: -1.55rem;
 }
