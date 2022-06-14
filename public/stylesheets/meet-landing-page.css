@@ -38,13 +38,16 @@ h1 {
 
 h2 {
     color: hsl(192, 37%, 48%);
+    font-size: 1rem;
+    line-height: 26px;
     font-weight: 900;
     margin-top: 64px;
+    letter-spacing: 4px;
 }
 
 h3 {
     color: hsl(240, 21%, 20%);
-    font-size: 2.25rem;
+    font-size: 2rem;
     font-weight: 900;
     line-height: 36px;
     width: 327px;
@@ -52,10 +55,11 @@ h3 {
 }
 
 h4 {
-    font-size: 2.25rem;
+    font-size: 2rem;
     font-weight: 900;
     line-height: 36px;
-    margin-top: 64px;
+    margin-top: 36px;
+    margin-bottom: 0;
 }
 
 p {
@@ -68,6 +72,10 @@ section {
     align-items: center;
     justify-content: center;
 }
+
+/*section .images {*/
+/*    display: grid;*/
+/*}*/
 
 .buttons {
     display: flex;
@@ -131,13 +139,55 @@ section {
 .footer p {
     margin-top: 24px;
     font-size: 1.125rem;
+    margin-bottom: 0;
 }
 
-.hero {
+.images {
+    margin-top: 40px;
+}
+
+.images .row {
+    display: grid;
+    grid-template-columns: 1fr 24px 1fr;
+    /*grid-column-gap: 24px;*/
+    grid-template-rows: minmax(auto, auto);
+    /*grid-row-gap: 24px;*/
+    /*grid-gap: 24px;*/
+}
+
+.images img {
+    border-radius: 11px;
+}
+
+.img-hero {
     width: 110vw;
     transform: translate(-5vw);
 }
 
+.img-man {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+.img-men {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.img-square {
+    width: 40vw;
+    height: auto;
+}
+
+.img-woman {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.img-women {
+    grid-column: 3;
+    grid-row: 1;
+}
 .info {
     background-color: hsl(268, 34%, 53%);
     width: 139px;
