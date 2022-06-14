@@ -7,6 +7,11 @@ body {
     font-family: 'Lexend Deca', sans-serif;
     font-weight: 400;
     font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
 }
 
 button {
@@ -32,13 +37,14 @@ h1 {
 }
 
 main {
-    width: 920px;
-    text-align: left;
+    /*width: 920px;*/
+    /*text-align: left;*/
     display: flex;
-    position: fixed;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
+    /*position: fixed;*/
+    /*left: 50%;*/
+    /*top: 50%;*/
+    /*transform: translate(-50%, -50%);*/
+    max-width: 920px;
 }
 
 p {
@@ -53,10 +59,11 @@ svg {
 
 .attribution {
     font-size: 11px;
-    position: fixed;
-    left: 50%;
-    transform: translate(-50%);
-    bottom: 10px;
+    margin-top: 50px;
+    /*position: fixed;*/
+    /*left: 50%;*/
+    /*transform: translate(-50%);*/
+    /*bottom: 10px;*/
 }
 
 .attribution a {
