@@ -34,6 +34,7 @@ h1 {
     font-weight: 900;
     line-height: 2.75rem;
     margin-top: 48px;
+    margin-bottom: 0;
 }
 
 h2 {
@@ -42,6 +43,7 @@ h2 {
     line-height: 1.625rem;
     font-weight: 900;
     margin-top: 64px;
+    margin-bottom: 0;
     letter-spacing: 4px;
 }
 
@@ -52,6 +54,7 @@ h3 {
     line-height: 2.25rem;
     width: 327px;
     margin-top: 24px;
+    margin-bottom: 0;
 }
 
 h4 {
@@ -229,6 +232,7 @@ section {
 
     .chat p {
         width: 457px;
+        margin-top: 34px;
     }
 
     .footer {
@@ -237,7 +241,7 @@ section {
     }
 
     .images {
-        margin: 55px 0 0 0;
+        margin: 42px 0 0 0;
         flex-wrap: nowrap;
     }
 
@@ -251,6 +255,10 @@ section {
     .info {
         margin-left: 16px;
     }
+
+    .numbers {
+        margin-top: 80px;
+    }
 }
 
 @media (min-width: 1440px) {
@@ -262,12 +270,12 @@ section {
     h3 {
         font-size: 2.5rem;
         line-height: 2.75rem;
+        width: 445px;
     }
 
     h4 {
         font-size: 2.5rem;
         line-height: 2.75rem;
-        margin-left: 165px;
     }
 
     p {
@@ -276,11 +284,25 @@ section {
         line-height: 1.625rem;
     }
 
+    .banner {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        flex-wrap: nowrap;
+    }
+
+    .banner p {
+        margin-left: 88px;
+        margin-right: 88px;
+    }
+
     .color-layer {
         height: 308px;
         text-align: left;
         display: flex;
         flex-direction: row;
+        justify-content: center;
+        align-items: center;
     }
 
     .footer {
@@ -305,4 +327,32 @@ section {
         margin: 15px;
     }
 
+    .img-hero-full {
+        visibility: hidden;
+        width: 0;
+        height: 0;
+    }
+
+    .img-hero-left {
+        visibility: visible;
+        min-width: 430px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .img-hero-right {
+        margin-top: 55px;
+        visibility: visible;
+        min-width: 430px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .numbers .chat {
+        margin-top: 80px;
+    }
+
+    .numbers .meetings {
+        margin-top: 72px;
+    }
 }
