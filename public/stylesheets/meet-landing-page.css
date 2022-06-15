@@ -32,14 +32,14 @@ h1 {
     color: hsl(240, 21%, 20%);
     font-size: 2.5rem;
     font-weight: 900;
-    line-height: 44px;
+    line-height: 2.75rem;
     margin-top: 48px;
 }
 
 h2 {
     color: hsl(192, 37%, 48%);
     font-size: 1rem;
-    line-height: 26px;
+    line-height: 1.625rem;
     font-weight: 900;
     margin-top: 64px;
     letter-spacing: 4px;
@@ -49,7 +49,7 @@ h3 {
     color: hsl(240, 21%, 20%);
     font-size: 2rem;
     font-weight: 900;
-    line-height: 36px;
+    line-height: 2.25rem;
     width: 327px;
     margin-top: 24px;
 }
@@ -57,7 +57,7 @@ h3 {
 h4 {
     font-size: 2rem;
     font-weight: 900;
-    line-height: 36px;
+    line-height: 2.25rem;
     margin-top: 36px;
     margin-bottom: 0;
 }
@@ -233,48 +233,76 @@ section {
 
     .footer {
         background: url("../assets/tablet/image-footer.jpg") no-repeat;
+        background-size: 100vw;
     }
 
     .images {
         margin: 55px 0 0 0;
         flex-wrap: nowrap;
-        /*display: flex;*/
-        /*align-items: center;*/
-        /*justify-content: center;*/
     }
 
     .images img {
-        /*border-radius: 11px;*/
         min-width: 164px;
         max-width: 255px;
         height: auto;
         margin: 6px;
     }
-
-    /*.img-man {*/
-    /*    margin: 0 39px 0 11px;*/
-    /*}*/
-
-    /*.img-men {*/
-    /*    margin: 0 0 0 11px;*/
-    /*}*/
-
-    /*.img-square {*/
-    /*    min-width: 164px;*/
-    /*    max-width: 255px;*/
-    /*    height: auto;*/
-    /*}*/
-
-    /*.img-woman {*/
-    /*    margin: 0 0 0 39px;*/
-    /*}*/
-
-    /*.img-women {*/
-    /*    margin: 0 0 0 11px;*/
-    /*}*/
-
+    
     .info {
         margin-left: 16px;
+    }
+}
+
+@media (min-width: 1440px) {
+    h1 {
+        font-size: 4rem;
+        line-height: 4rem;
+    }
+
+    h3 {
+        font-size: 2.5rem;
+        line-height: 2.75rem;
+    }
+
+    h4 {
+        font-size: 2.5rem;
+        line-height: 2.75rem;
+        margin-left: 165px;
+    }
+
+    p {
+        width: 540px;
+        font-size: 1.125rem;
+        line-height: 1.625rem;
+    }
+
+    .color-layer {
+        height: 308px;
+        text-align: left;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .footer {
+        background: url("../assets/desktop/image-footer.jpg") no-repeat;
+        background-size: 100vw;
+        height: 308px;
+    }
+
+    .footer p {
+        width: 308px;
+        margin-left: 125px;
+        margin-right: 92px;
+    }
+
+    .images {
+        margin-top: 39px;
+    }
+
+    .images img {
+        width: 255px;
+        height: auto;
+        margin: 15px;
     }
 
 }
