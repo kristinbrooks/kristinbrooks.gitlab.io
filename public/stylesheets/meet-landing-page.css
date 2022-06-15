@@ -73,10 +73,6 @@ section {
     justify-content: center;
 }
 
-/*section .images {*/
-/*    display: grid;*/
-/*}*/
-
 .buttons {
     display: flex;
     flex-direction: column;
@@ -90,6 +86,14 @@ section {
 .chat .download {
     margin-top: 32px;
     background-color: hsl(192, 37%, 48%);
+}
+
+.chat .download:hover {
+    background-color: hsl(192, 90%, 77%);
+}
+
+.chat .info:hover {
+    background-color: hsl(268, 100%, 86%);
 }
 
 .chat span {
@@ -120,8 +124,7 @@ section {
 }
 
 .footer {
-    background-image: url("../assets/mobile/image-footer.jpg");
-    background-repeat: no-repeat;
+    background: url("../assets/mobile/image-footer.jpg") no-repeat;
     background-size: 100vw;
     height: 428px;
     color: hsl(0, 0%, 98%);
@@ -130,6 +133,10 @@ section {
 .footer .download {
     margin-top: 32px;
     background-color: hsl(268, 34%, 53%);
+}
+
+.footer .download:hover {
+    background-color: hsl(268, 100%, 86%);
 }
 
 .footer span {
@@ -148,46 +155,63 @@ section {
 
 .images .row {
     display: grid;
-    grid-template-columns: 1fr 24px 1fr;
+    grid-template-columns: 1fr 1fr;
     /*grid-column-gap: 24px;*/
     grid-template-rows: minmax(auto, auto);
     /*grid-row-gap: 24px;*/
-    /*grid-gap: 24px;*/
+    /*gap: 24px 24px;*/
 }
 
 .images img {
     border-radius: 11px;
 }
 
-.img-hero {
+.img-hero-full {
     width: 110vw;
     transform: translate(-5vw);
+}
+
+.img-hero-left {
+    visibility: hidden;
+    width: 0;
+    height: 0;
+}
+
+.img-hero-right {
+    visibility: hidden;
+    width: 0;
+    height: 0;
 }
 
 .img-man {
     grid-column: 3;
     grid-row: 2;
+    margin: 12px 24px 0 12px;
 }
 
 .img-men {
     grid-column: 1;
     grid-row: 2;
+    margin: 12px 12px 0 24px;
 }
 
 .img-square {
-    width: 40vw;
+    width: 39vw;
     height: auto;
 }
 
 .img-woman {
     grid-column: 1;
     grid-row: 1;
+    margin: 0 12px 12px 24px;
 }
 
 .img-women {
     grid-column: 3;
     grid-row: 1;
+    margin: 0 24px 12px 12px;
 }
+
 .info {
     background-color: hsl(268, 34%, 53%);
     width: 139px;
