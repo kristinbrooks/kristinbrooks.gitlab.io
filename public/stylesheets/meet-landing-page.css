@@ -150,20 +150,18 @@ section {
 }
 
 .images {
-    margin-top: 40px;
-}
-
-.images .row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    /*grid-column-gap: 24px;*/
-    grid-template-rows: minmax(auto, auto);
-    /*grid-row-gap: 24px;*/
-    /*gap: 24px 24px;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 52px 12px 0 12px;
 }
 
 .images img {
     border-radius: 11px;
+    width: 151px;
+    height: auto;
+    margin: 12px;
 }
 
 .img-hero-full {
@@ -181,35 +179,6 @@ section {
     visibility: hidden;
     width: 0;
     height: 0;
-}
-
-.img-man {
-    grid-column: 3;
-    grid-row: 2;
-    margin: 12px 24px 0 12px;
-}
-
-.img-men {
-    grid-column: 1;
-    grid-row: 2;
-    margin: 12px 12px 0 24px;
-}
-
-.img-square {
-    width: 39vw;
-    height: auto;
-}
-
-.img-woman {
-    grid-column: 1;
-    grid-row: 1;
-    margin: 0 12px 12px 24px;
-}
-
-.img-women {
-    grid-column: 3;
-    grid-row: 1;
-    margin: 0 24px 12px 12px;
 }
 
 .info {
@@ -242,4 +211,70 @@ section {
 
 .meetings .numbers {
     margin-bottom: -1.55rem;
+}
+
+@media (min-width: 768px) {
+    p {
+        width: 573px;
+    }
+
+    .buttons {
+        flex-direction: unset;
+        margin-top: 32px;
+    }
+
+    .chat .download, .info {
+        margin-top: 0;
+    }
+
+    .chat p {
+        width: 457px;
+    }
+
+    .footer {
+        background: url("../assets/tablet/image-footer.jpg") no-repeat;
+    }
+
+    .images {
+        margin: 55px 0 0 0;
+        flex-wrap: nowrap;
+        /*display: flex;*/
+        /*align-items: center;*/
+        /*justify-content: center;*/
+    }
+
+    .images img {
+        /*border-radius: 11px;*/
+        min-width: 164px;
+        max-width: 255px;
+        height: auto;
+        margin: 6px;
+    }
+
+    /*.img-man {*/
+    /*    margin: 0 39px 0 11px;*/
+    /*}*/
+
+    /*.img-men {*/
+    /*    margin: 0 0 0 11px;*/
+    /*}*/
+
+    /*.img-square {*/
+    /*    min-width: 164px;*/
+    /*    max-width: 255px;*/
+    /*    height: auto;*/
+    /*}*/
+
+    /*.img-woman {*/
+    /*    margin: 0 0 0 39px;*/
+    /*}*/
+
+    /*.img-women {*/
+    /*    margin: 0 0 0 11px;*/
+    /*}*/
+
+    .info {
+        margin-left: 16px;
+    }
+
 }
