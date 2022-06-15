@@ -26,10 +26,10 @@ Users should be able to:
 
 ### Screenshot
 
-![Mobile View](../images/meet-landing-page-mobile.png)
-![Tablet View](../images/meet-landing-page-tablet.png)
-![Desktop View](../images/meet-landing-page-desktop.png)
-![Button Hover](../images/meet-landing-page-hover.png)
+![Mobile View](images/meet-landing-page-mobile.png)
+![Tablet View](images/meet-landing-page-tablet.png)
+![Desktop View](images/meet-landing-page-desktop.png)
+![Button Hover](images/meet-landing-page-hover.png)
 
 ### Links
 
